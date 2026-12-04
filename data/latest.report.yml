@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-02T23:11:51Z
+  collectedAt: 2026-12-04T02:55:02Z
 timeline:
   created: 2014-09-26
   lastCommit: 2026-11-24
@@ -20,7 +20,7 @@ popularity:
   fork: 4443
   release: 0
   contributor: 152
-  pullRequest: 810
+  pullRequest: 811
   issue: 108
 language:
   C++: 348574948
@@ -70,63 +70,63 @@ language:
 totalBytes: 407527986
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
     mergedPR: 0
-    openPR: 23
+    openPR: 21
     closedIssue: 1
-    openIssue: 25
+    openIssue: 23
     commit: 3
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
     mergedPR: 0
     openPR: 46
     closedIssue: 2
-    openIssue: 53
+    openIssue: 49
     commit: 15
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 0
     mergedPR: 0
-    openPR: 70
+    openPR: 71
     closedIssue: 17
     openIssue: 60
     commit: 290
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 0
     mergedPR: 1
-    openPR: 77
+    openPR: 78
     closedIssue: 26
     openIssue: 81
     commit: 1050
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 0
     mergedPR: 1
-    openPR: 77
+    openPR: 78
     closedIssue: 26
     openIssue: 82
     commit: 2276
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 0
     mergedPR: 1
-    openPR: 77
+    openPR: 78
     closedIssue: 26
     openIssue: 82
-    commit: 5569
+    commit: 5422
 total:
   release: 0
   mergedPR: 1
-  openPR: 77
+  openPR: 78
   closedIssue: 26
   openIssue: 82
   commit: 191419
 ---
 path: /home/runner/.x-repo/github.com/mysql/mysql-server
-collectedAt: 2026-12-02T23:20:22Z
+collectedAt: 2026-12-04T03:05:51Z
 loc:
   Cpp:
     code: 2742597
