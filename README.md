@@ -46,18 +46,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 77 · **Closed issues**: 26 · **Open issues**: 82 · **Commits**: 191419
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 78 · **Closed issues**: 26 · **Open issues**: 82 · **Commits**: 191419
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 0 | 23 | 1 | 25 | 3 |
-| last60d | 2026-10-03 | 0 | 0 | 46 | 2 | 53 | 15 |
-| 90d | 2026-09-03 | 0 | 0 | 70 | 17 | 60 | 290 |
-| last180d | 2026-06-05 | 0 | 1 | 77 | 26 | 81 | 1050 |
-| 360d | 2025-12-07 | 0 | 1 | 77 | 26 | 82 | 2276 |
-| last720d | 2024-12-12 | 0 | 1 | 77 | 26 | 82 | 5569 |
+| 30d | 2026-11-04 | 0 | 0 | 21 | 1 | 23 | 3 |
+| last60d | 2026-10-05 | 0 | 0 | 46 | 2 | 49 | 15 |
+| 90d | 2026-09-05 | 0 | 0 | 71 | 17 | 60 | 290 |
+| last180d | 2026-06-07 | 0 | 1 | 78 | 26 | 81 | 1050 |
+| 360d | 2025-12-09 | 0 | 1 | 78 | 26 | 82 | 2276 |
+| last720d | 2024-12-14 | 0 | 1 | 78 | 26 | 82 | 5422 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for mysql-server lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T23:20:36Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:06:01Z._
