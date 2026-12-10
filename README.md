@@ -24,16 +24,6 @@ Total: **7,650,796** lines of code across **32894** files in the top 5 languages
 | Bitbake | 296,841 | 46,009 | 44,863 | 2239 |
 | C | 272,609 | 51,440 | 41,876 | 583 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.1 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
-
 ## Source
 
 - **Upstream**: <https://github.com/mysql/mysql-server>
@@ -52,12 +42,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 0 | 19 | 5 | 18 | 1 |
-| last60d | 2026-10-10 | 0 | 0 | 39 | 6 | 40 | 14 |
-| 90d | 2026-09-10 | 0 | 0 | 64 | 21 | 53 | 184 |
-| last180d | 2026-06-12 | 0 | 1 | 74 | 30 | 77 | 985 |
-| 360d | 2025-12-14 | 0 | 1 | 74 | 30 | 78 | 2220 |
-| last720d | 2024-12-19 | 0 | 1 | 74 | 30 | 78 | 5377 |
+| 30d | 2026-11-10 | 0 | 0 | 19 | 5 | 18 | 1 |
+| last60d | 2026-10-11 | 0 | 0 | 39 | 6 | 28 | 14 |
+| 90d | 2026-09-11 | 0 | 0 | 64 | 21 | 53 | 184 |
+| last180d | 2026-06-13 | 0 | 1 | 74 | 30 | 77 | 985 |
+| 360d | 2025-12-15 | 0 | 1 | 74 | 30 | 78 | 2220 |
+| last720d | 2024-12-20 | 0 | 1 | 74 | 30 | 78 | 5364 |
 
 ## Improve this data
 
@@ -68,4 +58,4 @@ Install metadata for mysql-server lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:59:05Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:21:07Z._
