@@ -24,6 +24,16 @@ x install mysql-server
 | Bitbake | 296,841 | 46,009 | 44,863 | 2239 |
 | C | 272,609 | 51,440 | 41,876 | 583 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **5.1 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/mysql/mysql-server>
@@ -32,22 +42,22 @@ x install mysql-server
 
 ## 流行度
 
-- **Star**: 12,541 · **Fork**: 4,451 · **开放 issue**: 109 · **贡献者**: 152
+- **Star**: 12,541 · **Fork**: 4,451 · **开放 issue**: 110 · **贡献者**: 152
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 70 · **已关闭 issue**: 30 · **开放 issue**: 79 · **提交数**: 191419
+- **发布数**: 0 · **已合并 PR**: 1 · **开放 PR**: 71 · **已关闭 issue**: 30 · **开放 issue**: 80 · **提交数**: 191419
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 20 | 4 | 18 | 1 |
-| last60d | 2026-10-17 | 0 | 0 | 40 | 5 | 26 | 12 |
-| 90d | 2026-09-17 | 0 | 0 | 59 | 13 | 54 | 27 |
-| last180d | 2026-06-19 | 0 | 1 | 70 | 29 | 73 | 863 |
-| 360d | 2025-12-21 | 0 | 1 | 70 | 30 | 79 | 2193 |
-| last720d | 2024-12-26 | 0 | 1 | 70 | 30 | 79 | 5344 |
+| 30d | 2026-11-17 | 0 | 0 | 21 | 4 | 19 | 1 |
+| last60d | 2026-10-18 | 0 | 0 | 41 | 5 | 27 | 12 |
+| 90d | 2026-09-18 | 0 | 0 | 61 | 13 | 55 | 27 |
+| last180d | 2026-06-20 | 0 | 1 | 71 | 29 | 74 | 863 |
+| 360d | 2025-12-22 | 0 | 1 | 71 | 30 | 80 | 2193 |
+| last720d | 2024-12-27 | 0 | 1 | 71 | 30 | 80 | 5340 |
 
 ## 改进这些数据
 
@@ -58,4 +68,4 @@ mysql-server 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/inst
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T15:27:53Z._
+_数据快照: `data/card/261217.yml` · 2026-12-17T08:51:10Z._
