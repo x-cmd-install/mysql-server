@@ -24,16 +24,6 @@ Total: **7,650,796** lines of code across **32894** files in the top 5 languages
 | Bitbake | 296,841 | 46,009 | 44,863 | 2239 |
 | C | 272,609 | 51,440 | 41,876 | 583 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.1 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
-
 ## Source
 
 - **Upstream**: <https://github.com/mysql/mysql-server>
@@ -42,7 +32,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,541 · **Forks**: 4,451 · **Open issues**: 111 · **Contributors**: 152
+- **Stars**: 12,545 · **Forks**: 4,451 · **Open issues**: 111 · **Contributors**: 152
 
 ## Totals (cumulative)
 
@@ -52,12 +42,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 19 | 4 | 20 | 1 |
-| last60d | 2026-10-19 | 0 | 0 | 39 | 5 | 28 | 12 |
-| 90d | 2026-09-19 | 0 | 0 | 59 | 13 | 56 | 27 |
-| last180d | 2026-06-21 | 0 | 1 | 69 | 29 | 75 | 863 |
-| 360d | 2025-12-23 | 0 | 1 | 69 | 30 | 81 | 2193 |
-| last720d | 2024-12-28 | 0 | 1 | 69 | 30 | 81 | 5340 |
+| 30d | 2026-11-19 | 0 | 0 | 16 | 4 | 20 | 1 |
+| last60d | 2026-10-20 | 0 | 0 | 38 | 5 | 28 | 12 |
+| 90d | 2026-09-20 | 0 | 0 | 59 | 13 | 56 | 27 |
+| last180d | 2026-06-22 | 0 | 1 | 69 | 29 | 75 | 863 |
+| 360d | 2025-12-24 | 0 | 1 | 69 | 30 | 81 | 2193 |
+| last720d | 2024-12-29 | 0 | 1 | 69 | 30 | 81 | 5340 |
 
 ## Improve this data
 
@@ -68,4 +58,4 @@ Install metadata for mysql-server lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:47:52Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:34:32Z._
