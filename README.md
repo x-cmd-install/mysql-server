@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,548 · **Forks**: 4,454 · **Open issues**: 111 · **Contributors**: 152
+- **Stars**: 12,555 · **Forks**: 4,453 · **Open issues**: 112 · **Contributors**: 152
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 69 · **Closed issues**: 30 · **Open issues**: 81 · **Commits**: 191419
+- **Releases**: 0 · **Merged PRs**: 1 · **Open PRs**: 82 · **Closed issues**: 30 · **Open issues**: 82 · **Commits**: 191419
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 15 | 4 | 10 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 35 | 5 | 25 | 6 |
-| 90d | 2026-09-22 | 0 | 0 | 56 | 11 | 55 | 20 |
-| last180d | 2026-06-24 | 0 | 1 | 69 | 29 | 75 | 773 |
-| 360d | 2025-12-26 | 0 | 1 | 69 | 30 | 81 | 2193 |
-| last720d | 2024-12-31 | 0 | 1 | 69 | 30 | 81 | 5340 |
+| 30d | 2026-11-23 | 0 | 0 | 27 | 4 | 5 | 0 |
+| last60d | 2026-10-24 | 0 | 0 | 45 | 5 | 25 | 6 |
+| 90d | 2026-09-24 | 0 | 0 | 70 | 9 | 56 | 20 |
+| last180d | 2026-06-26 | 0 | 1 | 82 | 27 | 76 | 773 |
+| 360d | 2025-12-28 | 0 | 1 | 82 | 30 | 82 | 2193 |
+| last720d | 2025-01-02 | 0 | 1 | 82 | 30 | 82 | 5340 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for mysql-server lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:04:09Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:30:08Z._
